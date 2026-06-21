@@ -33,6 +33,7 @@
     <string name="component_title" msgid="6580046234562555655">"Összetevő állapota"</string>
     <string name="storage_title" msgid="5921235202250843966">"Tárhely állapota"</string>
     <string name="battery_title" msgid="6707361668941323259">"Akkumulátorállapot"</string>
+	<string name="enable_bluetooth">Kérjük kapcsolja be a Bluetooth-t a folytatáshoz</string>
     <string name="trusted_device_title" msgid="6291497999963968533">"Megbízható eszköz"</string>
     <string name="eval_mode_trusted_device_summary" msgid="8217291325895255590">"Felmérhet egy másik eszközt. Ehhez internetkapcsolat szükséges."</string>
     <string name="evaluated_device_title" msgid="5546625787928257821">"Kiértékelt eszköz"</string>

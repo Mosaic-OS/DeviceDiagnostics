@@ -23,6 +23,6 @@
 
   <Preference
       app:key="bluetooth_disabled"
-      app:title="Please enable bluetooth to continue"
+      app:title="@string/enable_bluetooth"
       app:isPreferenceVisible="false" />
 </PreferenceScreen>

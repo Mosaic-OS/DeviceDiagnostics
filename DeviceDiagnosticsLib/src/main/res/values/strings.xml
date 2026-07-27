@@ -39,6 +39,7 @@
   <string name="battery_title">Battery status</string>
 
   <!-- Evaluation mode -->
+  <string name="enable_bluetooth">Please enable Bluetooth to continue</string>
   <string name="trusted_device_title">Trusted device</string>
   <string name="eval_mode_trusted_device_summary">Assess another device. An Internet connection is required.</string>
   <string name="evaluated_device_title">Evaluated device</string>
